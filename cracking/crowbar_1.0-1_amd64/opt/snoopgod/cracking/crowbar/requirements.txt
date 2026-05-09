@@ -1,1 +1,1 @@
-paramiko==2.7.1
+paramiko==4.0.0
